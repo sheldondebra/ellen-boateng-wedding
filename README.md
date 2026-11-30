@@ -1,6 +1,6 @@
 # Ellen & Boateng
 
-Wedding website for 3 December 2026.
+Wedding website for 12 December 2026.
 
 Published at https://sheldondebra.github.io/ellen-boateng-wedding/
 
