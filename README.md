@@ -4,4 +4,4 @@ Wedding website for 12 December 2026.
 
 Published at https://sheldondebra.github.io/ellen-boateng-wedding/
 
-Guest RSVPs are saved through a separate hosted service. No guest responses or host credentials are stored in this repository.
+Guests RSVP through the couple’s official Google Form. A Google sign-in is required by the form’s existing settings. Earlier website responses remain in the protected host service. No guest responses or host credentials are stored in this repository.
